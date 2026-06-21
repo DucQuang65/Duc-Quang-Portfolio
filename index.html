@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Duc Quang | Game Developer Portfolio</title>
+    <meta name="description" content="Portfolio of Duc Quang, Software Engineering Student and Game Developer specializing in Backend Systems, Game AI, and Gameplay Programming.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Space+Grotesk:wght@400;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="cursor" class="cursor"></div>
+    
+    <nav class="navbar">
+        <div class="nav-content">
+            <a href="#hero" class="logo">DUCQUANG</a>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#cv">CV</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main>
+        <!-- 1. Hero -->
+        <section id="hero" class="hero-section hidden-element">
+            <div class="hero-background">
+                <!-- Placeholder visually striking image -->
+                <img src="images/bia.png" alt="Hero Background" class="bg-img">
+                <div class="overlay"></div>
+            </div>
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    <span class="glitch" data-text="Bui Quang Duc">Bui Quang Duc</span>
+                </h1>
+                <h2 class="hero-subtitle">Software Engineer & Game Developer</h2>
+                <div class="hero-tags">
+                    <span class="tag">Unity</span>
+                    <span class="tag">Godot</span>
+                    <span class="tag">C#</span>
+                </div>
+
+                <div class="hero-cta">
+                    <a href="#projects" class="btn btn-primary">View Projects</a>
+                    <a href="#cv" class="btn btn-secondary">View CV</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. About Me -->
+        <section id="about" class="about-section hidden-element section-light">
+            <div class="container">
+                <h2 class="section-title">About Me</h2>
+                <div class="about-grid">
+                    <div class="about-text-container">
+                        <p class="about-text">
+                            I am a Software Engineering Student at FPT University and a Game Developer. I specialize in building scalable backend systems with AI integration and crafting immersive games. Skilled in implementing core game logic, designing AI behaviors, and building interactive UI/UX to deliver the best player experiences.
+                        </p>
+                    </div>
+                    <div class="about-image-container">
+                        <img src="images/avt.png" alt="Duc Quang Avatar" class="about-avatar">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. Skills -->
+        <section id="skills" class="skills-section hidden-element">
+            <div class="container">
+                <h2 class="section-title">Skills & Tools</h2>
+                <div class="skills-grid">
+                    <div class="skill-category">
+                        <h3>Engines</h3>
+                        <ul class="skill-list">
+                            <li>Unity</li>
+                            <li>Godot</li>
+                        </ul>
+                    </div>
+                    <div class="skill-category">
+                        <h3>Programming</h3>
+                        <ul class="skill-list">
+                            <li>C#</li>
+                            <li>Node.js</li>
+                            <li>.NET 9</li>
+                        </ul>
+                    </div>
+                    <div class="skill-category">
+                        <h3>Backend & AI</h3>
+                        <ul class="skill-list">
+                            <li>RESTful API</li>
+                            <li>SQL Server</li>
+                            <li>AI Integrations</li>
+                        </ul>
+                    </div>
+                    <div class="skill-category">
+                        <h3>Tools</h3>
+                        <ul class="skill-list">
+                            <li>Git & GitHub</li>
+                            <li>Docker</li>
+                            <li>Playwright</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. My CV -->
+        <section id="cv" class="cv-section hidden-element section-light">
+            <div class="container">
+                <h2 class="section-title">My CV</h2>
+                <div class="cv-content">
+                    <p class="cv-text">View my full resume to see my academic background, detailed project contributions, and technical expertise.</p>
+                    <a href="Portfolio.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-primary cv-btn">
+                        <i data-feather="external-link"></i> View Resume (PDF)
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. Featured Projects -->
+        <section id="projects" class="projects-section">
+            <div class="container">
+                <h2 class="section-title hidden-element">Featured Projects</h2>
+                
+                <!-- Project 01 -->
+                <div class="project-card hidden-element">
+                    <div class="project-visual">
+                        <img src="images/project1.png" alt="Lone Scavenger Thumbnail" class="project-thumb static-img">
+                        <video src="images/project1.mp4" class="project-thumb hover-video" muted loop playsinline></video>
+                    </div>
+                    <div class="project-info">
+                        <h3 class="project-title">Lone Scavenger</h3>
+                        <div class="project-meta">
+                            <span>Godot</span> • <span>Team: 6</span> • <span>Gameplay Mechanics Developer</span>
+                        </div>
+                        <div class="project-contribution">
+                            <h4>Contributions</h4>
+                            <ul>
+                                <li>Game Systems</li>
+                                <li>UI Integration</li>
+                                <li>UI/UX Design</li>
+                                <li>Gameplay Testing</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-links">
+                    <a href="https://github.com/DucQuang65" target="_blank" rel="noopener noreferrer" class="project-link-btn" title="GitHub Repository">
+                        <i data-feather="github"></i> Github
+                    </a>
+                    <a href="https://www.youtube.com/watch?si=xGAhZcoN7CPmQHOd&v=Q2yGKpo7Cyg&feature=youtu.be" target="_blank" rel="noopener noreferrer" class="project-link-btn" title="YouTube Video">
+                        <i data-feather="youtube"></i> YouTube
+                    </a>
+                </div>
+
+                <!-- Project 03 -->
+                <div class="project-card reverse hidden-element">
+                    <div class="project-visual">
+                        <img src="images/project3.png" alt="Lao Hac: Rescuing Cau Vang Thumbnail" class="project-thumb static-img">
+                        <video src="images/project3.mp4" class="project-thumb hover-video" muted loop playsinline></video>
+                    </div>
+                    <div class="project-info">
+                        <h3 class="project-title">Lao Hac: Rescuing Cau Vang</h3>
+                        <div class="project-meta">
+                            <span>Unity</span> • <span>Team: 4 Developers</span> • <span>Core Programmer</span>
+                        </div>
+                        <div class="project-contribution">
+                            <h4>Contributions</h4>
+                            <ul>
+                                <li>AI Asset Pipeline</li>
+                                <li>Puzzle Mechanics</li>
+                                <li>Co-op Networking</li>
+                                <li>Game Systems</li>
+                                <li>Gameplay Programming</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-links reverse">
+                    <a href="https://github.com/DucQuang65/LaoHac" target="_blank" rel="noopener noreferrer" class="project-link-btn" title="GitHub Repository">
+                        <i data-feather="github"></i> Github
+                    </a>
+                    <a href="https://www.youtube.com/watch?v=JfbxfBMDvbk0" target="_blank" rel="noopener noreferrer" class="project-link-btn" title="YouTube Video">
+                        <i data-feather="youtube"></i> YouTube
+                    </a>
+                </div>
+
+                <!-- Project 04 -->
+                <div class="project-card hidden-element development-card">
+                    <div class="project-visual">
+                        <img src="images/project4.png" alt="Diary: White Thumbnail" class="project-thumb static-img">
+                        <video src="images/project4.mp4" class="project-thumb hover-video" muted loop playsinline></video>
+                    </div>
+                    <div class="project-info">
+                        <h3 class="project-title">Diary: White</h3>
+                        <div class="project-meta">
+                            <span>Godot</span> • <span>In Development</span> • <span>Core Programmer & Designer</span>
+                        </div>
+                        <div class="project-contribution">
+                            <h4>Contributions</h4>
+                            <ul>
+                                <li>Project Architecture & Logic</li>
+                                <li>Core Game Systems</li>
+                                <li>Inventory System</li>
+                                <li>Puzzle Systems</li>
+                                <li>UI/UX Design</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-links">
+                    <a href="https://store.steampowered.com/app/4783030/Diary_White/" target="_blank" rel="noopener noreferrer" class="project-link-btn" title="Steam Store">
+                        <i data-feather="shopping-bag"></i> Steam
+                    </a>
+                    <a href="https://www.facebook.com/profile.php?id=61590653342223" target="_blank" rel="noopener noreferrer" class="project-link-btn" title="Facebook Page">
+                        <i data-feather="facebook"></i> Facebook
+                    </a>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- 7. Contact -->
+        <section id="contact" class="contact-section hidden-element">
+            <div class="container">
+                <h2 class="section-title">Let's Connect</h2>
+                <div class="contact-links">
+                    <a href="https://github.com/DucQuang65" target="_blank" rel="noopener noreferrer" class="contact-btn">
+                        <i data-feather="github"></i> GitHub
+                    </a>
+                    <a href="mailto:ducquang0565@gmail.com" class="contact-btn">
+                        <i data-feather="mail"></i> Email
+                    </a>
+                    <a href="https://www.linkedin.com/in/%C4%91%E1%BB%A9c-b%C3%B9i-quang-56842438a/" target="_blank" rel="noopener noreferrer" class="contact-btn">
+                        <i data-feather="linkedin"></i> LinkedIn
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; <span id="year"></span> Bui Quang Duc. Built for Game Dev.</p>
+    </footer>
+
+    <!-- Feather Icons -->
+    <script src="https://unpkg.com/feather-icons"></script>
+    <script src="script.js"></script>
+</body>
+</html>
